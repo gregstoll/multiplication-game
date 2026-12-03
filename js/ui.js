@@ -119,7 +119,7 @@
       C.render(btn.querySelector('.buddy'), kind);
       btn.addEventListener('click', () => {
         settings.character = kind;
-        C.setMood(btn.querySelector('.buddy'), 'happy', 900);
+        C.setMood(btn.querySelector('.buddy'), 'happy', 1300);   // long enough for each buddy's animation to finish
         S.tap();
         updateSetup();
       });
@@ -230,7 +230,7 @@
   const typing = () => settings.mode === 'typing';
 
   const PRAISE = ['Great job!', 'You got it!', 'Awesome!', 'Super!', 'Yes! 🎉', 'Brilliant!', 'Nailed it!', 'Fantastic!', 'Way to go!'];
-  const PRAISE_BY_CHAR = { unicorn: 'Magical! ✨', penguin: 'Ice cool! ❄️', narwhal: 'Fin-tastic! 🌊', phoenix: 'Red hot! 🔥', dino: 'Dino-mite! 🦖' };
+  const PRAISE_BY_CHAR = { unicorn: 'Magical! ✨', penguin: 'Ice cool! ❄️', narwhal: 'Fin-tastic! 🌊', phoenix: 'Red hot! 🔥', dino: 'Dino-mite! 🦖', dragon: 'Roar-some! 🐉' };
   const PRAISE_RETRY = ['You got it!', 'There you go!', "Yes, that's it!", 'Good thinking!'];
   const OOPS = ['Not quite. Try again!', 'Almost! Try again.', 'Oops! Have another go.', 'Keep trying, you can do it!'];
 
